@@ -1,17 +1,14 @@
-import { useState, type ReactNode, useEffect } from "react";
-import { ThemeContext, type ThemeMode } from "../../context/ThemeContext";
-
-type ThemeType = {
-  children: ReactNode;
-};
+import { useState } from "react";
+import { ThemeContext } from "../../context/ThemeContext";
+import type { ThemeMode, ThemeType } from "@/types/Theme.types";
 
 export default function ThemeProvider({ children }: ThemeType) {
-  const [theme, setTheme] = useState<ThemeMode>("light");
+  const [theme, setTheme] = useState<ThemeMode>("dark");
 
   const colors = {
     light: {
       primary: "#e3e3e7",
-      secondary: "#d4d4d8"
+      secondary: "#c5c5c5",
     },
     dark: {
       primary: "#71717b",
@@ -19,15 +16,9 @@ export default function ThemeProvider({ children }: ThemeType) {
     },
   };
 
-  useEffect(() => {
-    const root = window.document.documentElement;
-    root.classList.remove("light", "dark");
-    root.classList.add(theme);
-  }, [theme]);
-
   return (
-    <ThemeContext.Provider value={{ theme, setTheme, colors }}>
+    <ThemeContext value={{ theme, setTheme, colors }}>
       {children}
-    </ThemeContext.Provider>
+    </ThemeContext>
   );
 }

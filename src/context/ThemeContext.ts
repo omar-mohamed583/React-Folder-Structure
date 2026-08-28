@@ -1,30 +1,12 @@
+import type { Theme } from "@/types/Theme.types";
 import {
   createContext,
   useContext,
-  type Dispatch,
-  type SetStateAction,
 } from "react";
-
-export type ThemeMode = "light" | "dark";
-
-type Theme = {
-  theme: ThemeMode;
-  setTheme: Dispatch<SetStateAction<ThemeMode>>;
-  colors: {
-    light: {
-      primary: string;
-      secondary: string;
-    };
-    dark: {
-      primary: string;
-      secondary: string;
-    };
-  };
-};
 
 export const ThemeContext = createContext<Theme | null>(null);
 
-export default function useTheme() {
+export default function useTheme(): Theme {
   const context = useContext(ThemeContext);
 
   if (!context) {

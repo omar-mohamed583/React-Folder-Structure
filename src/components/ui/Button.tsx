@@ -1,4 +1,5 @@
 import { type ButtonProps } from "../../types/button.props";
+import useTheme from "@/context/ThemeContext";
 
 export default function Button({
   children,
@@ -6,10 +7,11 @@ export default function Button({
   variant,
   disabled = false,
 }: ButtonProps) {
+  const { theme } = useTheme();
   return (
     <button
       onClick={onClick}
-      className={`rounded-xl border border-current transition-colors cursor-pointer duration-300 hover:bg-[hsl(from_currentColor_h_s_l_/.6)] bg-[hsl(from_currentColor_h_s_l_/.3)] p-2 ${variant === "primary" ? "text-[#00c298]" : variant === "secondary" ? "text-[#737574]" : "text-[#c20007]"}`}
+      className={`flex gap-2 content-center items-center rounded-lg border border-current transition-colors cursor-pointer duration-300 hover:bg-[hsl(from_currentColor_h_s_l_/.4)] bg-[hsl(from_currentColor_h_s_l_/.2)] p-2 ${variant === "primary" ? (theme === "light" ? "text-blue-800" : "text-orange-400") : variant === "secondary" ? "text-[#978c8c]" : "text-[#d10108]"} fill-current backdrop-blur-md`}
       disabled={disabled}
     >
       {children}
