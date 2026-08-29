@@ -6,7 +6,7 @@ export default function MainSection() {
   const { theme } = useTheme();
   return (
     <section
-      className="relative first:z-0 grid [grid-template-areas:'stack'] *:[grid-area:stack]"
+      className="min-h-screen relative first:z-0 grid [grid-template-areas:'stack'] *:[grid-area:stack]"
       id="hero"
     >
       <MagicRings
@@ -33,8 +33,8 @@ export default function MainSection() {
         clickBurst={false}
       />
 
-      <div className="pt-36 px-13 relative z-10 gap-10 flex flex-col max-w-fit [&>button]:max-w-fit backdrop-blur-[1px]">
-        <h2 className="text-5xl leading-[normal] font-semibold max-w-170">
+      <div className="pt-45 px-13 relative z-10 gap-10 flex flex-col max-w-fit [&>button]:max-w-fit backdrop-blur-[1px]">
+        <h2 className="lg:text-5xl text-3xl leading-[normal] font-semibold max-w-170">
           Ready to get job-ready and build real-world experience?
         </h2>
 
