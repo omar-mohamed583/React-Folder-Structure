@@ -14,10 +14,10 @@ export default function Nav() {
       </button>
 
       <div ref={nav} className="top-[101%] flex right-0 opacity-0 pointer-events-none z-10 absolute md:static flex-col md:flex-row [&.active]:pointer-events-auto md:bg-transparent [&.active]:opacity-100 gap-5 p-4 transition-opacity duration-200 bg-zinc-400 rounded-b-lg md:opacity-100 md:pointer-events-auto">
-        <a href="#hero">Home</a>
-        <a href="#about">About</a>
-        <a href="#testimonial">Testimonial</a>
-        <a href="#contact">Contact</a>
+        <a href="#hero" className="fancy-link">Home</a>
+        <a href="#about" className="fancy-link">About</a>
+        <a href="#stat" className="fancy-link">Statistics</a>
+        <a href="#contact" className="fancy-link">Contact</a>
       </div>
     </nav>
   );

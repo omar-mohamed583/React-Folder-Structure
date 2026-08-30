@@ -136,11 +136,14 @@ export default function StatisticsSection() {
     },
   ];
   return (
-    <section className="relative">
+    <section id="stat" className="relative stat grid place-content-center">
+      <h2 className="text-5xl mx-auto mb-12 leading-[normal] font-bold">Statistics</h2>
+      <div className="overflow-x-auto max-w-375">
       <Table
         columns={columns}
         data={data}
       />
+      </div>
     </section>
   );
 }

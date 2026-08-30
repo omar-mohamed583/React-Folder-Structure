@@ -29,8 +29,12 @@ export default function AboutSection() {
     },
   ];
   return (
-    <section className="grid content-center py-10 overflow-clip">
-      <div className="max-w-375 grid grid-cols-[repeat(auto-fit,minmax(auto,min(90%,22rem)))] mx-auto gap-10 justify-center">
+    <section id="about" className="max-w-375 grid content-center py-10 overflow-clip">
+      <h2 className="text-5xl mx-auto mb-12 leading-[normal] font-bold">
+        About Us
+      </h2>
+
+      <div className="max-w-full grid grid-cols-[repeat(auto-fit,minmax(auto,min(95vw,22rem)))] mx-auto gap-x-10 gap-y-6 justify-center">
         {cardsContent.map((card) => (
           <Card
             key={card.id}
