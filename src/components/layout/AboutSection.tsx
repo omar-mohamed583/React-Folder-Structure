@@ -29,7 +29,7 @@ export default function AboutSection() {
     },
   ];
   return (
-    <section id="about" className="max-w-375 grid content-center py-10 overflow-clip">
+    <section id="about" className="max-w-375 grid content-center py-10 overflow-clip mx-auto">
       <h2 className="text-5xl mx-auto mb-12 leading-[normal] font-bold">
         About Us
       </h2>

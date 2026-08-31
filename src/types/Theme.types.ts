@@ -17,6 +17,17 @@ export type Theme = {
   };
 };
 
+export interface ColorsType {
+  light: {
+    primary: string;
+    secondary: string;
+  };
+  dark: {
+    primary: string;
+    secondary: string;
+  };
+}
+
 export type ThemeType = {
   children: ReactNode;
 };
